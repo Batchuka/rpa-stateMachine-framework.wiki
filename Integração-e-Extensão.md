@@ -1,0 +1,1 @@
+Integração e Extensão: Dicas sobre como integrar o pytrobot com outras bibliotecas ou sistemas e como estender sua funcionalidade com customizações.
