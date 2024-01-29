@@ -1,0 +1,1 @@
+Uma visão geral do projeto, incluindo o propósito do framework pytrobot, suas principais características e benefícios, e uma breve introdução de como ele funciona.
