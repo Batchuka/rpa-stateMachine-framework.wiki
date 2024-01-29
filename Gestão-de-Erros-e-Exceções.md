@@ -1,0 +1,1 @@
+Informações sobre como o framework lida com erros e exceções, e como os usuários podem implementar suas próprias lógicas de erro.
