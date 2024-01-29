@@ -1,0 +1,1 @@
+Uma descrição da arquitetura do pytrobot, explicando os principais componentes como States, Actions, Tools, Layers (como DatasetLayer, ObjectsLayer, MachineLayer) e como eles interagem entre si.
