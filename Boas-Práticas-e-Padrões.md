@@ -1,0 +1,1 @@
+Um conjunto de recomendações e melhores práticas para desenvolver automações eficientes e confiáveis usando o pytrobot.
