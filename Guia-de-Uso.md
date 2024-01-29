@@ -1,0 +1,1 @@
+Uma página que explica como usar o framework, incluindo como criar e registrar States, Actions e Tools, bem como exemplos práticos.
