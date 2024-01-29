@@ -1,0 +1,1 @@
+Detalhes sobre os decoradores fornecidos pelo framework (como @State, @Action, @Tool, @Transition) e como usá-los corretamente.
