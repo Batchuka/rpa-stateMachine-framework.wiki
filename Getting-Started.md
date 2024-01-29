@@ -1,0 +1,1 @@
+Uma página com instruções passo a passo sobre como instalar e configurar o framework, incluindo requisitos do sistema e dependências.
